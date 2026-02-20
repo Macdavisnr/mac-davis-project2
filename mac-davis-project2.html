@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sports Post UI</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+    background-color: #000;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    margin: 0;
+    color: #fff;
+}
+
+.post-container {
+    width: 600px;
+    background-color: #111;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.profile-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.profile-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.profile-info span {
+    color: gray;
+    font-size: 14px;
+}
+
+.more {
+    margin-left: auto;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.post-text p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.highlight {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.post-image {
+    margin-top: 15px;
+}
+
+.post-video video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.post-stats {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: gray;
+    font-size: 14px;
+    </style>
+</head>
+<body>
+
+<div class="post-container">
+
+    <!-- Header -->
+    <div class="post-header">
+        <img src="cbs-logo.jpg" 
+        class="profile-img">
+        <div class="profile-info">
+            <h3>CBS Sports Golazo</h3>
+            <span>@CBSSportsGolazo</span>
+        </div>
+        <div class="more">⋮</div>
+    </div>
+
+    <!-- Tweet Text -->
+    <div class="post-text">
+        <p>
+            "I want to know what [Gianluca Prestianini] said. 
+            That's when the game stopped, the game didn't stop because of the celebration."
+        </p>
+
+        <p class="highlight">
+            Thierry Henry reflects on José Mourinho’s comments after the match
+        </p>
+    </div>
+
+    <div class="post-video"> <video controls>
+        <source src="studio.mp4.mp4" 
+        type="video/mp4">
+    </video>
+        
+    </div>
+
+    <!-- Stats -->
+    <div class="post-stats">
+        <span>454 Reposts</span>
+        <span>85 Quotes</span>
+        <span>3,734 Likes</span>
+        <span>360K Views</span>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
